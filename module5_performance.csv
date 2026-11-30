@@ -1,0 +1,3 @@
+dataset,rows,bad_rate,auc,gini,ks
+train,4626,10.05,0.8629,0.7259,56.2
+test,1713,15.24,0.8284,0.6569,52.5
